@@ -1,6 +1,8 @@
 # 💫 About Me:
 
 👋 Hi, I'm Ishita Grover
+
+
 Data Analyst dedicated to transforming fragmented datasets into clear, actionable business intelligence. My work bridges the gap between raw data and strategic decision-making using the SQL-Python-Power BI-Excel stack.
 
 
